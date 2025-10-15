@@ -1,0 +1,1 @@
+select * from {{ source('raw','MST_TEN_ALL')}}

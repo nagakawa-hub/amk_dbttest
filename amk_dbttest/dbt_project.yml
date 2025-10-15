@@ -1,0 +1,27 @@
+name: amk_dbttest
+version: 1.0.0
+config-version: 2
+profile: amk_dbttest
+model-paths:
+  - models
+analysis-paths:
+  - analyses
+test-paths:
+  - tests
+seed-paths:
+  - seeds
+macro-paths:
+  - macros
+snapshot-paths:
+  - snapshots
+models:
+  amk_dbttest:
+    staging:
+      +materialized: view
+      +schema: "STG"
+    intermediate:
+      +materialized: view
+      +schema: "INT"
+    marts:
+      +materialized: view
+      +schema: "MARTS"

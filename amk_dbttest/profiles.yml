@@ -1,0 +1,11 @@
+amk_dbttest:
+  target: dev
+  outputs:
+    dev:
+      type: snowflake
+      role: ACCOUNTADMIN
+      warehouse: TASTY_BYTES_DBT_WH
+      database: DBT_AMK_TESTDB
+      schema: 'DEV'
+      account: ' '
+      user: ' '

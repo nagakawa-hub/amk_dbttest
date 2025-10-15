@@ -1,0 +1,15 @@
+version: 2
+
+sources:
+  - name: raw
+    schema: raw
+    database: DBT_AMK_TESTDB
+    description: "RAWデータ層のスキーマ"
+
+    tables:
+      - name: MEISAI_JNL_ALL
+        description: "明細ジャーナルの全店RAWデータ"
+      - name: MST_KOURI
+        description: "小売店マスタ"
+      - name: MST_TEN_ALL
+        description: "店マスタ"
